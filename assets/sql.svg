@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>SQL</title>
+  <path fill="#2879bc" d="M4 9h32v22a16 6 0 0 1-32 0Z"/>
+  <ellipse cx="20" cy="9" rx="16" ry="6" fill="#60b9ed"/>
+  <path d="M4 18a16 6 0 0 0 32 0M4 26a16 6 0 0 0 32 0" fill="none" stroke="#c6ebff" stroke-width="2"/>
+</svg>
