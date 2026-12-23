@@ -8,11 +8,9 @@
 
 ## About me
 
-I’m Jitarth. I recently completed my **MS in Artificial Intelligence at Boston University** and previously studied Electronics and Communication Engineering at **BITS Pilani - K K Birla Goa Campus**.
+I’m an AI engineer with a background in electronics and software development. I work mostly on Machine Learning, Computer Vision, LLM apps and AI Agents, and I like building the apps around them too.
 
-I started out building web apps at **AlmaConnect**. Since then, I’ve worked with oral pathologists at **AIIMS New Delhi** and built tools at **BU’s Center for Media Innovation & Social Impact** to help Dorchester residents explore neighborhood safety reports alongside city data.
-
-Lately I’ve been thinking about how to tell when an AI gets the right answer for the wrong reason. My favorite example comes from building a chess coach. It’s easy to check whether the coach picked the best move. It’s much harder to check whether it taught you anything useful.
+I’m especially curious about how agents arrive at an answer. When an agent gets something right, how can we tell whether it used the right evidence or just got lucky?
 
 ```yaml
 working_on:  AI agents that can verify their answers
